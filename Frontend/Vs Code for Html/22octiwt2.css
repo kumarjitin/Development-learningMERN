@@ -1,0 +1,20 @@
+.container{
+    display:flex;
+    flex-wrap: wrap;
+    height: 400PX;
+    WIDTH:300PX;
+    flex-direction: column-reverse;
+    border: SOLID black;
+
+}
+.container>div{
+    height:100px;
+    width:100px;
+    align-items: right;
+    color: black;}
+.A{background-color: PINK;}
+.B{background-color: yellow;}
+.C{background-color: black;}
+.D{background-color: orange;}
+.E{background-color: yellow;}
+.F{background-color: black;}

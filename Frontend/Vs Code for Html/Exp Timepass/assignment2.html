@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Genox | Digital Agency</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: #fff;
+            color: #333;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 40px;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+
+            margin: 0 15px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+
+
+        }
+
+        .btn {
+            background: deeppink;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border: none;
+            border-radius: 10%;
+
+        }
+
+        .hero {
+            background: linear-gradient(rgba(50, 0, 150, 0.6), rgba(65, 34, 128, 0.6)), url('hero.png');
+            color: white;
+            padding: 150px 40px;
+            text-align: left;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: deeppink;
+        }
+
+        .hero p {
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        .team {
+            padding: 60px 40px;
+            background: #f6fdff;
+            text-align: center;
+        }
+
+        .team .teammembers {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .members {
+            align-content: left;
+            justify-content: left;
+            text-align: left;
+
+        }
+
+        .member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 5%;
+        }
+
+
+
+        .contact {
+            padding: 60px 40px;
+            text-align: center;
+            background: #fff;
+        }
+
+        .contact form {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact input,
+        .contact textarea {
+            margin: 10px 0;
+            padding: 15px;
+            font-size: 16px;
+        }
+
+        .contact textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+        footer h3 span {
+            color: deeppink;
+        }
+
+        footer h4 {
+            margin-bottom: 10px;
+        }
+
+        footer input {
+            padding: 8px;
+            margin-right: 5px;
+            border: none;
+        }
+
+        footer button {
+            padding: 8px;
+            background: deeppink;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header>
+        <div class="logo">GEN<span>OX</span></div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Pages</a>
+            <a href="#">Works</a>
+            <a href="#">Blog</a>
+            <a href="#">Blocks</a>
+        </nav>
+        <div class="button">
+            <a href="#" class="btn">Start a Project</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p style="background-image: url('hero.png');">
+            <h1>Crafting Digital <br>Experience to <br>help Brands <span>GROW</span></h1>
+            <p>The digital agency with a human approach</p>
+            <a href="" class="btn">Check Out Our Work</a>
+        </div>
+    </section>
+
+
+    <section class="team">
+        <div class="teammembers">
+            <div class="members">
+                <h4>Meet the Team</h4>
+                <h1>People of <br> behind work</h1>
+                <p>We're always expanding hard working creators.</p>
+                <a href="#" class="btn">Meet All Team</a>
+            </div>
+            <div class="member">
+                <img src="andrew.png" alt="Andrew Rover">
+                <h4>Andrew Rover</h4>
+                <p>CEO, Genox</p>
+            </div>
+            <div class="member">
+                <img src="marina.png" alt="Marina Bedi">
+                <h4>Marina Bedi</h4>
+                <p>Developer, Genox</p>
+            </div>
+            <div class="member">
+                <img src="lakshay.png" alt="Ajax Holder">
+                <h4>Ajax Holder</h4>
+                <p>Head of Research, Genox</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="contact">
+        <h2>Get in Touch</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+
+    <footer>
+        <div class="footer-left">
+            <h3>GEN<span>OX</span></h3>
+            <p>©️ 2019. All rights reserved.<br>Designed & Developed by <strong>Softnio</strong></p>
+        </div>
+        <div class="footermid">
+            <h4>Company</h4>
+            <p>About us<br>Why Genox?<br>Meet the team</p>
+        </div>
+        <div class="footermid">
+            <h4>Services</h4>
+            <p>Digital Media<br>Strategy<br>Development</p>
+        </div>
+        <div class="footerright">
+            <h4>Get our staff</h4>
+            <input type="email" placeholder="Your Email">
+            <button>✈️</button>
+        </div>
+    </footer>
+
+</body>
+
+</html>

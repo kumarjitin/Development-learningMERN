@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="task">
+    <input type="text" id="t"> </input>
+    <button id="b"> Submit</button>
+    </div>
+    <script>
+        let a= document.getElementById("task");
+        let t= document.getElementById("t");
+        let b= document.getElementById("b");
+
+        b.addEventListener("click",()=>{
+            let c=document.createElement("p");
+            c.innerText=t.value;
+            a.appendChild(c);
+        })
+    </script>
+</body>
+</html>

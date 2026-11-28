@@ -1,0 +1,19 @@
+.container{ display:flex;
+    background-color:purple;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+    
+   
+  }
+.container>div{
+    background-color: linear-gradient
+    width: 100px;
+    height: 90px;
+    border: 5px blue dotted;
+    color:red;
+    text-align :right;
+    
+
+
+
+  }

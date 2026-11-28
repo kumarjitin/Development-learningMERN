@@ -1,0 +1,13 @@
+.container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.container>div{
+    max-height: 400px;
+    width: 100px;
+    align-items: right;
+    color: black;}
+.W{background-color: red;}
+.X{background-color: yellow;}
+.Y{background-color: green;}
+.Z{background-color: maroon;}
